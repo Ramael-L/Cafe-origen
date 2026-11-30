@@ -506,3 +506,10 @@ TABLA PARA EL INFORME:
 | generarVentas | 10.000 ventas | 1.489200 | 0.149 s |
 
 
+
+
+## Semana 1 — Día 3 (MiniRetos 9–12)
+
+Se terminaron las optimizaciones de clientes recurrentes con Set y Map, el catálogo de combos y frecuencias, la ventana deslizante, los dos punteros y la integración del reporte v1.0. Para conservar intactos los registros de los dos primeros días, las **seis fases del método de resolución, los ejemplos, las trazas y los casos borde** se documentan en [BITACORA_DIA3.md](BITACORA_DIA3.md).
+
+Las mediciones y su interpretación se encuentran en [RENDIMIENTO_DIA3.md](RENDIMIENTO_DIA3.md). La revisión de un compañero debe corresponder a una observación real; no se fabrica una revisión ni un historial de commits anteriores.

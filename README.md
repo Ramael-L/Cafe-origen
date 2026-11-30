@@ -61,3 +61,20 @@ Medir las funciones del motor y obtener proyecciones:
 **Guía para estudiar el código:** [GUIA_DEL_CODIGO.md](GUIA_DEL_CODIGO.md) explica qué hace cada archivo JavaScript, cómo funcionan sus funciones principales, qué reciben, qué devuelven y cómo probarlos.
 
 Consulta **RENDIMIENTO.md** para el informe técnico de la versión v0.2. Las mediciones son experimentales y las proyecciones son estimaciones, no garantías de ejecución.
+
+
+## Semana 1 — Día 3 (MiniRetos 9–12)
+
+Completados los ejercicios de optimización con Set y Map, catálogo y frecuencias, ventana deslizante y dos punteros, reporte v1.0 y pruebas. Los Días 1 y 2 permanecen disponibles.
+
+Desde la raíz del repositorio:
+
+```bash
+node src/pruebas-dia3.js
+node src/medir-dia3.js
+node src/medir-semana.js
+node src/medir-versiones.js
+node src/reporte.js 100000
+```
+
+Para estudiar el código, consulta [README_DIA3.md](README_DIA3.md) y [GUIA_DIA3.md](GUIA_DIA3.md). Las trazas y los resultados de pruebas están en [BITACORA_DIA3.md](BITACORA_DIA3.md) y [RENDIMIENTO_DIA3.md](RENDIMIENTO_DIA3.md).

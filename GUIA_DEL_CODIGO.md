@@ -366,3 +366,8 @@ Estas tareas **no se modifican en este cambio**: aquí solo documentamos el func
 ---
 
 **Consejo:** cuando termines una nueva función, actualiza esta guía con su entrada, qué pasos hace, qué devuelve, qué pasa con un arreglo vacío y cómo probarla. Así aprenderás a explicar tu propio código.
+
+
+## 8. Ampliación del Día 3 (MiniRetos 9–12)
+
+El Día 3 añadió `src/optimizar-recurrentes.js` (Set y Map), `src/catalogo.js`, `src/comercial.js` (combos, frecuencias y cliente único), `src/semana.js` (ventana deslizante y dos punteros), `src/pruebas-dia3.js`, mediciones y el reporte integrado v1.0. Lee [GUIA_DIA3.md](GUIA_DIA3.md) para estudiar cada función y [BITACORA_DIA3.md](BITACORA_DIA3.md) para las trazas y casos borde.

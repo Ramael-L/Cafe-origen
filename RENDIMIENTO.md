@@ -128,3 +128,21 @@ Las pruebas y mediciones se pueden reproducir desde la raíz del repositorio:
     node src/medir-informe.js
 
 **Fuentes:** archivos JavaScript del propio repositorio y los resultados de ejecución registrados en **bitacora.md**. Las cifras descritas como medidas proceden de esas pruebas; los tiempos para un millón de ventas son proyecciones.
+
+
+## Ampliación v1.0 — MiniRetos 9 a 12
+
+| Función nueva | Tiempo esperado | Memoria extra | Justificación |
+|---|---|---|---|
+| clientesRecurrentesSet | O(n) | O(c) | Recorre las ventas una vez y mantiene Sets de clientes distintos. |
+| comprasPorCliente | O(n) | O(c) | Cuenta compras por cliente en un Map. |
+| clientesRecurrentesMap | O(n) | O(c) | Cuenta y luego recorre las claves únicas. |
+| comboRegalo (bruta) | O(p²) | O(1) | Compara todas las parejas distintas. |
+| comboRegaloMap | O(p) | O(p) | Consulta complementos guardados en Map. |
+| productoEstrellaPorCiudad | O(n) | O(n) | Map de frecuencias por ciudad/producto. |
+| primerClienteUnico | O(n) | O(c) | Dos pasadas para contar y encontrar. |
+| mejorSemanaBruta | O(n·k) | O(1) | Recalcula cada ventana completa. |
+| mejorSemana | O(n) | O(1) | Añade el nuevo día y quita el anterior. |
+| parMasCercano | O(p log p) | O(p) | Ordena una copia y usa dos punteros. |
+
+Donde n = ventas o días, c = clientes distintos, p = productos, k = días por ventana; accesos Map/Set en tiempo O(1) **promedio**. El reporte final **no ejecuta la búsqueda cuadrática** de clientes recurrentes. Las mediciones de las versiones v0.1 y v1.0 en 10.000 y 100.000 ventas están en [RENDIMIENTO_DIA3.md](RENDIMIENTO_DIA3.md), porque los tiempos reales dependen del equipo. Que el reporte v1.0 añada más análisis no significa necesariamente que el tiempo total sea inferior al de v0.1.
