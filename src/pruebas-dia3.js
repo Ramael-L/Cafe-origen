@@ -8,6 +8,7 @@ const { catalogo } = require('./catalogo');
 const { comboRegalo, comboRegaloMap, productoEstrellaPorCiudad, primerClienteUnico } = require('./comercial');
 const { ventasDiarias, mejorSemana, mejorSemanaBruta, parMasCercano } = require('./semana');
 const { generarReporte } = require('./reporte');
+const { ventasDelDia } = require('./analitica');
 
 const pruebas = [];
 function prueba(nombre, accion) {
@@ -75,5 +76,11 @@ prueba('Reporte con 100000 ventas y secciones nuevas', () => {
     assert.ok(reporte.includes(titulo));
   }
   assert.ok(!reporte.includes('NaN') && !reporte.includes('undefined'));
+});
+prueba('Resumen diario: fecha con ventas y fecha vacía', () => {
+  const totalAntes = ventas.length;
+  assert.equal(ventasDelDia(ventas, '2026-09-04').length, 2);
+  assert.deepEqual(ventasDelDia(ventas, '2026-09-30'), []);
+  assert.equal(ventas.length, totalAntes);
 });
 console.log(`\n${pruebas.length} pruebas superadas.`);

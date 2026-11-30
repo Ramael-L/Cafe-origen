@@ -3,7 +3,7 @@
 const ventasOriginales = require('./datos');
 const { generarVentas } = require('./generador');
 const { totalVendido, unidadesVendidas, ventaMayor, ticketPromedio,
-  totalPorCiudad, unidadesPorProducto, topProductosPorValor, normalizarCiudad }
+  totalPorCiudad, unidadesPorProducto, topProductosPorValor, normalizarCiudad, ventasDelDia }
   = require('./analitica');
 const { clientesRecurrentesSet } = require('./optimizar-recurrentes');
 const { catalogo } = require('./catalogo');
@@ -53,7 +53,7 @@ function generarReporte(ventas) {
   // faltaba en la versión publicada del reporte.
   lineas.push('\n5. RESUMEN POR DÍA');
   for (const fecha of ['2026-09-04', '2026-09-30']) {
-    const delDia = ventas.filter(v => v.fecha === fecha);
+    const delDia = ventasDelDia(ventas, fecha);
     lineas.push(`${fecha}: ${delDia.length} registros, ${pesos(totalVendido(delDia))}, ticket ${pesos(ticketPromedio(delDia))}`);
   }
 

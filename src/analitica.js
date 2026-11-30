@@ -244,3 +244,12 @@ module.exports = {
 };
 
 
+
+
+  
+// MiniReto 4: devuelve una copia de los registros de una fecha.
+// Si no hay ventas ese día, el resultado es [].
+function ventasDelDia(ventas, fecha) {
+    return ventas.filter(venta => venta.fecha === fecha);
+}
+module.exports.ventasDelDia = ventasDelDia;

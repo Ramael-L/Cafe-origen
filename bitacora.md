@@ -513,3 +513,7 @@ TABLA PARA EL INFORME:
 Se terminaron las optimizaciones de clientes recurrentes con Set y Map, el catálogo de combos y frecuencias, la ventana deslizante, los dos punteros y la integración del reporte v1.0. Para conservar intactos los registros de los dos primeros días, las **seis fases del método de resolución, los ejemplos, las trazas y los casos borde** se documentan en [BITACORA_DIA3.md](BITACORA_DIA3.md).
 
 Las mediciones y su interpretación se encuentran en [RENDIMIENTO_DIA3.md](RENDIMIENTO_DIA3.md). La revisión de un compañero debe corresponder a una observación real; no se fabrica una revisión ni un historial de commits anteriores.
+
+### Ajustes de auditoría de los Días 1 y 4
+
+Se agregó a `src/explorar.js` la impresión del último registro, que solicitaba el MiniReto 1. Se incorporó `ventasDelDia(ventas, fecha)` en `src/analitica.js` y el reporte lo reutiliza, de modo que un día sin ventas devuelve una lista vacía y un ticket promedio cero, sin `NaN`. Estas correcciones son aditivas: no cambian los datos de prueba ni sustituyen los ejercicios previos.

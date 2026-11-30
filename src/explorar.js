@@ -12,3 +12,6 @@ console.log("cuarta venta", ventas[3].producto);
 
 //me muestra los datos en una tabla 
 console.table(ventas);
+
+// Verificación solicitada en el MiniReto 1: último registro.
+console.log("Última venta:", ventas.at(-1));
